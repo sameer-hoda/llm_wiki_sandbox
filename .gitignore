@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.local
+keys/
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Databases & Private Data
+*.db
+whatsapp.db
+messages.db
+brain/
+.sync_state
+latest_digest.txt
+
+# Build artifacts
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+node_modules/
+.venv/
+venv/
+env/
+
+# Generated outputs
+*.log
+*.tmp
+.output/
+coverage/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
